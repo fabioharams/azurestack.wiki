@@ -23,13 +23,16 @@ There is one VHD (MicrosoftAzureStackPOC.VHDX) that you need to mount and change
 -	Open X:\AzureStackInstaller\PoCDeployment\Invoke-AzureStackDeploymentPrecheck.ps1 (X = drive letter mounted) using PowerShell ISE:
        
        Line 62
-          This line is used to setup the required disks (3 physical disks). You don’t need to change this line (just for your information) because USB or VHD (mounted) not worked here. 
+          This line is used to setup the required disks (3 physical disks). You don’t need to change this line (just for your information) because USB or VHD (mounted) not worked here.
+
        Line 98
           This is the line that defines the required memory for the physical server. You can change to 32 but do not use any physical server with less than 32GB RAM. I tried with 16GB of RAM (without nested virtualization) but I received a lot of errors during setup.
+
 -	Open X:\AzureStackInstaller\PoCFabricInstaller\CreateVM.ps1 with PowerShell ISE ( X =  drive letter mounted)
        Line 36
           The parameter –MemoryStartupBytes define the amount of RAM for each virtual machine (the PoC create 10 VMs). I had used 2GB as a parameter for my demo environment
           You can remove the other 2 lines above 
+          
 -	Open X:\AzureStackInstaller\PoCFabricInstaller\PoCFabricSettings.xml using NotePad and use CTRL+F to search XRPVM and edit the following parameter:
           <ProcessorCount>4</ProcessorCount>
           This parameter defines the amount of virtual processors for each virtual machine. The XRPVM Virtual Machine use  8 VPs and you need to change this.
