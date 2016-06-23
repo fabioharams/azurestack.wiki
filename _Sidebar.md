@@ -1,3 +1,0 @@
-# topics
-
-## topic 1
