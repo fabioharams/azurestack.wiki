@@ -38,3 +38,9 @@ There is one VHD (MicrosoftAzureStackPOC.VHDX) that you need to mount and change
           
           <ProcessorCount>4</ProcessorCount>
           This parameter defines the amount of virtual processors for each virtual machine. The XRPVM Virtual Machine use  8 VPs and you need to change this.
+
+3) Azure Active Directory
+
+       The setup describes that you need an separate Azure AD. I created one separate domain and one account (like: admin@xptodomain.onmicrosoft.com) with Global Admin permission. Don’t forget to logon at least one time to change the initial password
+
+The entire process will spend almost 5 to 6 hours. After that you may receive one error at the end of the script (something about status but you can ignore). Just wait almost 15minutes before logon (some background processes requires more time to finish). 
